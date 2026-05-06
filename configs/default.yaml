@@ -1,0 +1,20 @@
+project:
+  name: nano-agent-designer
+  seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+
+model:
+  node_dim: 32
+  hidden_dim: 128
+  output_dim: 1
+
+rl:
+  algorithm: PPO
+  total_timesteps: 10000
+
+tracking:
+  wandb_project: nano-agent-designer
+

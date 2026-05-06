@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nano-agent-designer"
+version = "0.1.0"
+description = "AI nano-drug design research scaffold with GNN and RL components."
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
